@@ -1,0 +1,45 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #0077ff, #00cc99);
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  width: 400px;
+  color: white;
+  text-align: center;
+}
+
+.winner-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.close-btn {
+  background: #fff;
+  color: #0077ff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.close-btn:hover {
+  background: #00cc99;
+  color: #fff;
+  transition: 0.3s;
+}
